@@ -212,7 +212,7 @@ The 31 lessons above are reference points, not the ceiling. The [`projects/`](pr
 Live positions and programs that put the roadmap's skills to work: jobs, internships, hackathons, scholarships, research programs, fellowships, and open source programs tagged with the areas this repo teaches. Open the Apply link to apply on the organization's own page.
 
 <!-- BEGIN_OPPORTUNITIES -->
-#### 💼 Jobs (83)
+#### 💼 Jobs (81)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -229,8 +229,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Electrical Integration Engineer | Applied Intuition | Bangalore | RTL, Semiconductor, Hardware | [Apply](https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7) |
 | Firmware Engineer | Applied Intuition | Bangalore | Embedded, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/applied/4cee3e2f-3fec-42fd-a700-d570798d815a) |
 | Firmware Validation Engineer | Applied Intuition | Bangalore | Embedded, RTL, Semiconductor | [Apply](https://jobs.ashbyhq.com/applied/9cfb2e93-8f7c-449e-8d21-61e22fff075a) |
-| Cloud Quality Engineer | Cerebras Systems | Bengaluru, IND | Hardware, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/224566db-c2c9-4b81-9534-a9917ea1aaa6) |
-| ML Systems Performance Engineer | Cerebras Systems | Bengaluru, IND | Semiconductor, Hardware, Computer Architecture | [Apply](https://jobs.ashbyhq.com/cerebras/474768a4-7e4f-43c9-a9d3-f23dfe6be406) |
+| Senior Security Operations Analyst | Cerebras Systems | Bengaluru, IND | Hardware, EDA, Computer Architecture | [Apply](https://jobs.ashbyhq.com/cerebras/ad571479-117a-474d-a980-b825922ae791) |
 | Growth Lead | Coram AI | Bangalore | Computer Architecture | [Apply](https://jobs.ashbyhq.com/coram-ai/6b35ab23-8d54-4ece-a467-eb04ca80da25) |
 | Member of Technical Staff, Backend | Coram AI | Bangalore | Computer Architecture | [Apply](https://jobs.ashbyhq.com/coram-ai/4689a957-bf88-4eea-9b32-004025bf4544) |
 | Member of Technical Staff, Real Time Sy… | Coram AI | Bangalore | Hardware, Computer Architecture, Low-level Systems | [Apply](https://jobs.ashbyhq.com/coram-ai/41539d29-f1e7-462c-8236-10336a9909b3) |
@@ -269,7 +268,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Verification Lead (Lead DV) | Lumilens | Bengaluru, India | Embedded, FPGA, RTL | [Apply](https://jobs.ashbyhq.com/lumilens/b6a08465-22c2-4df7-833f-db4d751568c0) |
 | Salesforce Developer | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/345a4fb1-58a4-4d3a-abc8-9cdedf45de54) |
 | Principal Engineer - SONiC Manageabilit… | Upscale AI | India - Bangalore | Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/749a5df9-9f1c-4590-b162-7531b5b8ed10) |
-| Principal Engineer – Design Verification | Upscale AI | India - Bangalore | RTL, ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/0f643396-fc5d-4c10-b21f-406b36bc80e8) |
 | Principal Engineer – Physical Design | Upscale AI | India - Bangalore | ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/8160d67a-c69c-4326-9dff-cb16518e2f3a) |
 | Principal Engineer_RTL Design | Upscale AI | India - Bangalore | ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/a26a36dd-47fa-47a5-992d-fef262c93756) |
 | Principal Engineer_SDK, SAI & Platform… | Upscale AI | India - Bangalore | ASIC, Semiconductor, Electronics | [Apply](https://jobs.lever.co/upscale-ai/b49482aa-a281-414b-bffd-19d04476017e) |
@@ -300,7 +298,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Technical Program Manager (Semiconducto… | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Embedded, ASIC, Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4467798009) |
 | Wafer Architect | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor, Hardware | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342271009) |
 
-#### 🎓 Internships (19)
+#### 🎓 Internships (18)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -320,7 +318,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Mobile Engineer | SPAN | Bengaluru | Embedded, Hardware, Automotive | [Apply](https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620) |
 | Platform Infrastructure / Site Reliabil… | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/6235dab9-a4b4-4c6b-941e-2f7ed7195493) |
 | Platform Infrastructure Engineer | SPAN | Bengaluru | ASIC, Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/618d8db2-903e-4f96-b7d6-567bce3877ed) |
-| Site Operation Manager | Collaborative Robotics | Remote | Hardware, Robotics, EDA | [Apply](https://jobs.ashbyhq.com/cobot/6c9480d6-139c-4017-91c9-2d437f4613eb) |
 | Outreachy Internship | Outreachy | Remote | Embedded, FPGA, EDA | [Apply](https://www.outreachy.org/) |
 | Memory Developer (remote) | Sunday Robotics | Remote | Hardware, Robotics | [Apply](https://jobs.ashbyhq.com/sunday/f92adbe3-da24-4edd-8599-4f60dec7bd5f) |
 
@@ -352,14 +349,13 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 |---|---|---|---|---|
 | ISCOS RISC-V International Fellowship | RISC-V International | Remote | Computer Architecture, RTL, ASIC | [Apply](https://riscv.org/) |
 
-#### 🌐 Open source programs (11)
+#### 🌐 Open source programs (10)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
+| Cloud & Devops Engineer | Cerebras Systems | Bengaluru, IND | Hardware, Computer Architecture, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/9a1770a8-a0e5-4be1-9b4d-bc98e56f012d) |
 | Full Stack Machine Learning Engineer | Cerebras Systems | Bengaluru, IND | Hardware, Computer Architecture, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/c2198d42-ccad-4bee-aa43-83027aa5e46e) |
-| Manager kernel software | Cerebras Systems | Bengaluru, IND | FPGA, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/cerebras/1c63f451-b4d1-44e4-a31a-8c0cd3045222) |
 | Release Qualification Team Lead | Cerebras Systems | Bengaluru, IND | Hardware, EDA, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/084b4552-7d3a-491b-87ff-92e195aa2ef2) |
-| Senior Software Development Engineer in… | Cerebras Systems | Bengaluru, IND | ASIC, Semiconductor, Hardware | [Apply](https://jobs.ashbyhq.com/cerebras/ba24de32-d882-4e27-b398-90e6356297c5) |
 | BMS / EPMS Controls Lead | Cerebras Systems | Remote (US) | Electronics, Hardware, Computer Architecture | [Apply](https://jobs.ashbyhq.com/cerebras/a7b631a6-292f-4fae-8b7d-a4e4f82956bb) |
 | Lead Engineer, Critical Facility Operat… | Cerebras Systems | Remote (US) | RTL, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/cerebras/0e00a241-92ad-4ca6-a80f-e8353bf4a36f) |
 | Lead Technical Program Manager, Critica… | Cerebras Systems | Remote (US) | Hardware, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/4661837d-fadd-40a6-8df4-2d78df99e70a) |
