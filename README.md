@@ -212,7 +212,7 @@ The 31 lessons above are reference points, not the ceiling. The [`projects/`](pr
 Live positions and programs that put the roadmap's skills to work: jobs, internships, hackathons, scholarships, research programs, fellowships, and open source programs tagged with the areas this repo teaches. Open the Apply link to apply on the organization's own page.
 
 <!-- BEGIN_OPPORTUNITIES -->
-#### 💼 Jobs (79)
+#### 💼 Jobs (69)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -225,9 +225,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Thermal Engineer | Aeva | Bangalore | Semiconductor, Electronics, Hardware | [Apply](https://jobs.lever.co/aeva/c0e7c150-45ff-4286-9b0e-214c89c2cffc) |
 | Senior Embedded Software Developer(RTOS) | Alif Semiconductor | Bangalore, India | Embedded, Semiconductor | [Apply](https://jobs.lever.co/alifsemi/f0d842ee-66ce-42a7-ac48-c409498bd713) |
 | Senior Software Developer- USB | Alif Semiconductor | Bangalore, India | Embedded, Semiconductor, Computer Architecture | [Apply](https://jobs.lever.co/alifsemi/1f921624-cee6-43b6-9374-8c871ab2abf2) |
-| Electrical Integration Engineer | Applied Intuition | Bangalore | RTL, Semiconductor, Hardware | [Apply](https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7) |
-| Firmware Engineer | Applied Intuition | Bangalore | Embedded, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/applied/4cee3e2f-3fec-42fd-a700-d570798d815a) |
-| Firmware Validation Engineer | Applied Intuition | Bangalore | Embedded, RTL, Semiconductor | [Apply](https://jobs.ashbyhq.com/applied/9cfb2e93-8f7c-449e-8d21-61e22fff075a) |
 | Senior Security Operations Analyst | Cerebras Systems | Bengaluru, IND | Hardware, EDA, Computer Architecture | [Apply](https://jobs.ashbyhq.com/cerebras/ad571479-117a-474d-a980-b825922ae791) |
 | Growth Lead | Coram AI | Bangalore | Computer Architecture | [Apply](https://jobs.ashbyhq.com/coram-ai/6b35ab23-8d54-4ece-a467-eb04ca80da25) |
 | Member of Technical Staff, Backend | Coram AI | Bangalore | Computer Architecture | [Apply](https://jobs.ashbyhq.com/coram-ai/4689a957-bf88-4eea-9b32-004025bf4544) |
@@ -251,28 +248,22 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Staff Engineer – Embedded SoC Firmware… | Kandou | Pune | Embedded, ASIC, Semiconductor | [Apply](https://jobs.ashbyhq.com/kandou-ai/d0bd9ea3-8823-47ba-b65e-ec940b7a4261) |
 | System Firmware Lead (AI Memory Fabrics… | Kandou | Pune | Embedded, ASIC, Semiconductor | [Apply](https://jobs.ashbyhq.com/kandou-ai/35668839-756d-46f6-b091-425ca14a3e61) |
 | Analog and Mixed Signal Layout Engineer | Lumilens | Bengaluru, India | RTL, ASIC, Semiconductor | [Apply](https://jobs.ashbyhq.com/lumilens/ff1c4bac-e6e8-44df-8c11-c54152ccdbfd) |
-| Hardware Test Engineer | Lumilens | Bengaluru, India | Semiconductor, Electronics, Hardware | [Apply](https://jobs.ashbyhq.com/lumilens/8c2bb962-56ae-4a3b-bc91-2ef11187eef7) |
 | IT Specialist | Lumilens | Bengaluru, India | ASIC, Hardware | [Apply](https://jobs.ashbyhq.com/lumilens/d98bfbe3-237d-4254-9968-f54ad6ff0b1b) |
-| Power Integrity Engineer | Lumilens | Bengaluru, India | Embedded, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/lumilens/dd6bfb9e-43fe-4093-82c6-c4ed1384c55b) |
-| Principal Mechanical Engineer | Lumilens | Bengaluru, India | Semiconductor, Hardware, DSP | [Apply](https://jobs.ashbyhq.com/lumilens/74fa6578-aa5f-43fc-b69e-a699bdf6e91e) |
 | RTL Design Lead/IC Front-End Architect/… | Lumilens | Bengaluru, India | RTL, Semiconductor, EDA | [Apply](https://jobs.ashbyhq.com/lumilens/7aa98243-a799-4d2c-8c05-300726cc7170) |
 | Senior Embedded Firmware Engineer | Lumilens | Bengaluru, India | Embedded, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/lumilens/c463e5ab-69de-40c1-b4bd-7c133a0ed9fd) |
 | Senior Program Manager | Lumilens | Bengaluru, India | Semiconductor, Hardware | [Apply](https://jobs.ashbyhq.com/lumilens/b8d9ad06-67cb-4bb0-a8d4-cbe5838964fa) |
 | Senior Signal Integrity Engineer | Lumilens | Bengaluru, India | ASIC, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/lumilens/e9285a8f-df83-4680-96be-9aa566d18f94) |
-| Senior Software Test Automation Engineer | Lumilens | Bengaluru, India | Semiconductor, Electronics, Hardware | [Apply](https://jobs.ashbyhq.com/lumilens/268af14e-e0c6-429b-a088-7cff6923d639) |
-| Signal Integrity Engineer-1.6 OSFP Boar… | Lumilens | Bengaluru, India | Embedded, ASIC, Semiconductor | [Apply](https://jobs.ashbyhq.com/lumilens/7798d00c-e4e3-48d6-a43e-065d41bc1c5e) |
 | Sr. Manager/Director FP&A | Lumilens | Bengaluru, India | Semiconductor, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/lumilens/c9be49be-29d7-4227-916b-9f52ba761577) |
-| Thermal Engineer | Lumilens | Bengaluru, India | ASIC, Electronics | [Apply](https://jobs.ashbyhq.com/lumilens/265f9e9e-d409-48fa-9fe7-061161353ef6) |
 | Verification Lead (Lead DV) | Lumilens | Bengaluru, India | Embedded, FPGA, RTL | [Apply](https://jobs.ashbyhq.com/lumilens/b6a08465-22c2-4df7-833f-db4d751568c0) |
 | Salesforce Developer | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/345a4fb1-58a4-4d3a-abc8-9cdedf45de54) |
 | Principal Engineer - SONiC Manageabilit… | Upscale AI | India - Bangalore | Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/749a5df9-9f1c-4590-b162-7531b5b8ed10) |
 | Principal Engineer – Physical Design | Upscale AI | India - Bangalore | ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/8160d67a-c69c-4326-9dff-cb16518e2f3a) |
 | Principal Engineer_RTL Design | Upscale AI | India - Bangalore | ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/a26a36dd-47fa-47a5-992d-fef262c93756) |
 | Principal Engineer_SDK, SAI & Platform… | Upscale AI | India - Bangalore | ASIC, Semiconductor, Electronics | [Apply](https://jobs.lever.co/upscale-ai/b49482aa-a281-414b-bffd-19d04476017e) |
-| Senior Manager – Physical Design | Upscale AI | India - Bangalore | RTL, ASIC, VLSI | [Apply](https://jobs.lever.co/upscale-ai/d3366d3e-11e3-4c1a-b615-580d4a9b336b) |
 | Senior Principal ASIC Design Engineer | Upscale AI | India - Bangalore | RTL, ASIC, VLSI | [Apply](https://jobs.lever.co/upscale-ai/3c362b5d-57b5-45f2-a6e7-bae71d0a6358) |
 | Senior Principal Engineer - Design Veri… | Upscale AI | India - Bangalore | RTL, ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/6ef5d2fe-78d6-4ec0-a302-58d4ebe4278a) |
 | Senior Principal Engineer - Design Veri… | Upscale AI | India - Bangalore | RTL, ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/9149e72d-ee97-498a-a587-3546d293afb2) |
+| Sr. Staff/Principal Engineer - DevOps/S… | Upscale AI | India - Bangalore | Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/6e4c8cec-10d7-4201-90bb-fdd29e878668) |
 | Business Development Manager (Defense) | Aeva | Remote | Semiconductor, Electronics, Robotics | [Apply](https://jobs.lever.co/aeva/f6a659ec-b0d4-4f70-8259-582765ef5773) |
 | Engineering Technician | Applied Intuition | Australia Remote | ASIC, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/applied/bded8844-1f21-42ee-ab17-7a056440716a) |
 | Network Security Engineer (Remote) | Cerebras Systems | Remote (US) | Electronics, Hardware, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/84a9df6b-fe96-4711-8106-971d829b6dc2) |
@@ -285,7 +276,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | DFT Lead | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4357713009) |
 | IO Module Engineer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342710009) |
 | Lead Architect | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Edge AI | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342653009) |
-| Mechanical Design Engineer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4331551009) |
 | Micro-Optics Engineer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Semiconductor, Electronics, Hardware | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4330137009) |
 | Packaging Engineer- Materials | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4330706009) |
 | PCB Design Engineer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Hardware | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4337013009) |
@@ -296,7 +286,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Technical Program Manager (Semiconducto… | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Embedded, ASIC, Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4467798009) |
 | Wafer Architect | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor, Hardware | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342271009) |
 
-#### 🎓 Internships (19)
+#### 🎓 Internships (20)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -313,6 +303,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Device - Software Engineer (Firmware) | SPAN | Bengaluru | Embedded, Electronics, Hardware | [Apply](https://jobs.ashbyhq.com/span/49e95a7b-944e-4b4c-8a25-2187c092a75d) |
 | Device - Software Engineer (Functional… | SPAN | Bengaluru | Embedded, RTL, ASIC | [Apply](https://jobs.ashbyhq.com/span/98107b13-239e-4c8e-9597-350ab676239e) |
 | HR Intern | SPAN | Bengaluru | Automotive | [Apply](https://jobs.ashbyhq.com/span/1a44454a-c4eb-4a73-8f5b-7d3b921c0c1f) |
+| Intern - Finance | SPAN | Bengaluru | ASIC, Automotive | [Apply](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | Mobile Engineer | SPAN | Bengaluru | Embedded, Hardware, Automotive | [Apply](https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620) |
 | Platform Infrastructure / Site Reliabil… | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/6235dab9-a4b4-4c6b-941e-2f7ed7195493) |
 | Platform Infrastructure Engineer | SPAN | Bengaluru | ASIC, Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/618d8db2-903e-4f96-b7d6-567bce3877ed) |
