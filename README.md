@@ -212,7 +212,7 @@ The 31 lessons above are reference points, not the ceiling. The [`projects/`](pr
 Live positions and programs that put the roadmap's skills to work: jobs, internships, hackathons, scholarships, research programs, fellowships, and open source programs tagged with the areas this repo teaches. Open the Apply link to apply on the organization's own page.
 
 <!-- BEGIN_OPPORTUNITIES -->
-#### 💼 Jobs (69)
+#### 💼 Jobs (70)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -268,9 +268,9 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Business Development Manager (Defense) | Aeva | Remote | Semiconductor, Electronics, Robotics | [Apply](https://jobs.lever.co/aeva/f6a659ec-b0d4-4f70-8259-582765ef5773) |
 | Engineering Technician | Applied Intuition | Australia Remote | ASIC, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/applied/bded8844-1f21-42ee-ab17-7a056440716a) |
 | Network Security Engineer (Remote) | Cerebras Systems | Remote (US) | Electronics, Hardware, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/84a9df6b-fe96-4711-8106-971d829b6dc2) |
+| Channel Sales Manager - Mid Atlantic | Coram AI | US Remote | Computer Architecture | [Apply](https://jobs.ashbyhq.com/coram-ai/f88dc3b8-d56a-4a36-85fd-c26fe5776c34) |
 | Strategic Account Director | SPAN | Remote | Hardware, EDA, Automotive | [Apply](https://jobs.ashbyhq.com/span/ea9789b5-416a-46c6-8303-08dc4cc5ed1c) |
 | Territory Sales Manager - Southwest | SPAN | Remote | Electronics, Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/e57c2d9b-73be-4723-8cf4-40ab724acdbc) |
-| Director, Field & Channel Marketing Ope… | Upscale AI | US - Remote | Semiconductor, Computer Architecture | [Apply](https://jobs.lever.co/upscale-ai/79aec6d6-01af-4cec-a6c3-7dbb70133d72) |
 | Senior Test Engineer | Upscale AI | Taiwan - Remote | Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/3f12ccd0-a6ca-4bb2-983a-63ff8606fd99) |
 | Analog/Mixed Signal Designer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Electronics | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4336994009) |
 | Architect- Subsystem | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | RTL, Computer Architecture | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342723009) |
@@ -283,10 +283,11 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | PHY/SERDES Lead | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4336877009) |
 | PIC Design Engineer | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor, Electronics | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342450009) |
 | SoC Architect | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor, Computer Architecture | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4356624009) |
+| System Platform Technical Program Manag… | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4545943009) |
 | Technical Program Manager (Semiconducto… | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | Embedded, ASIC, Semiconductor | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4467798009) |
 | Wafer Architect | Volantis Semiconductor | Hybrid Remote/SF Bay Area/Austin/Boston | ASIC, Semiconductor, Hardware | [Apply](https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4342271009) |
 
-#### 🎓 Internships (21)
+#### 🎓 Internships (22)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -307,6 +308,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Mobile Engineer | SPAN | Bengaluru | Embedded, Hardware, Automotive | [Apply](https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620) |
 | Platform Infrastructure / Site Reliabil… | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/6235dab9-a4b4-4c6b-941e-2f7ed7195493) |
 | Platform Infrastructure Engineer | SPAN | Bengaluru | ASIC, Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/618d8db2-903e-4f96-b7d6-567bce3877ed) |
+| Program Manager | SPAN | Bengaluru | Embedded, Electronics, Hardware | [Apply](https://jobs.ashbyhq.com/span/c21c7775-b759-48d3-b852-77e544cbaa36) |
 | QA Engineer | SPAN | Bengaluru | Embedded, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/span/925037d5-9ecf-4d39-bedf-1269d92e6784) |
 | Sr. Staff/Principal Engineer - DevOps/S… | Upscale AI | India - Bangalore | Embedded, Semiconductor, Computer Architecture | [Apply](https://jobs.lever.co/upscale-ai/73953d21-c80f-48e8-acb1-a62a8739f269) |
 | Outreachy Internship | Outreachy | Remote | Embedded, FPGA, EDA | [Apply](https://www.outreachy.org/) |
@@ -340,7 +342,7 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 |---|---|---|---|---|
 | ISCOS RISC-V International Fellowship | RISC-V International | Remote | Computer Architecture, RTL, ASIC | [Apply](https://riscv.org/) |
 
-#### 🌐 Open source programs (10)
+#### 🌐 Open source programs (9)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -348,7 +350,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Full Stack Machine Learning Engineer | Cerebras Systems | Bengaluru, IND | Hardware, Computer Architecture, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/c2198d42-ccad-4bee-aa43-83027aa5e46e) |
 | Release Qualification Team Lead | Cerebras Systems | Bengaluru, IND | Hardware, EDA, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/084b4552-7d3a-491b-87ff-92e195aa2ef2) |
 | BMS / EPMS Controls Lead | Cerebras Systems | Remote (US) | Electronics, Hardware, Computer Architecture | [Apply](https://jobs.ashbyhq.com/cerebras/a7b631a6-292f-4fae-8b7d-a4e4f82956bb) |
-| Lead Engineer, Critical Facility Operat… | Cerebras Systems | Remote (US) | RTL, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/cerebras/0e00a241-92ad-4ca6-a80f-e8353bf4a36f) |
 | Lead Technical Program Manager, Critica… | Cerebras Systems | Remote (US) | Hardware, Edge AI | [Apply](https://jobs.ashbyhq.com/cerebras/4661837d-fadd-40a6-8df4-2d78df99e70a) |
 | CHIPS Alliance GSoC Mentor Organization | CHIPS Alliance (Linux Foundation) | Remote | FPGA, RTL, ASIC | [Apply](https://www.chipsalliance.org/) |
 | FOSSi Foundation GSoC Umbrella | FOSSi Foundation | Remote | Computer Architecture, RTL, ASIC | [Apply](https://fossi-foundation.org/gsoc) |
