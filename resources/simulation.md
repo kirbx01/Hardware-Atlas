@@ -107,6 +107,7 @@ Different simulators are strong at different layers of a project, from a blinkin
 | [Nand2Tetris](https://www.nand2tetris.org/) | Online / downloaded | Building a computer from NAND gates up | Project-based course ending in a working CPU and OS. |
 | [ASIC-World](http://www.asic-world.com/) | Online | Verilog/SystemVerilog/digital design reference | One of the oldest, most comprehensive free references available. |
 | [ChipVerify](https://www.chipverify.com/) | Online | Verilog, SystemVerilog, UVM tutorials | Modern, well-maintained verification-focused tutorials. |
+| [Will it beep?](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/beep/) | Online | Breadboard continuity | Keep one probe at e9. Predict which of f9, a9 and e10 shares its metal strip, then check all three with the virtual meter. |
 | [VLab (Ministry of Education, India)](https://www.vlab.co.in/) | Online | Basic electrical circuits, DSP, digital logic labs | Interactive virtual laboratory exercises. |
 | [VLab VLSI (IIT Guwahati)](https://vlsi-iitg.vlabs.ac.in/) | Online | VLSI design rules, SPICE modeling, inverter characteristics | Focused virtual lab modules for VLSI fundamentals. |
 | [NanoHub](https://nanohub.org/) | Online | Semiconductor device physics, nanoelectronics | Hosted by Purdue University; browser-based simulation tools. |
