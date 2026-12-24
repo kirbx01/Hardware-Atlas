@@ -212,7 +212,7 @@ The 31 lessons above are reference points, not the ceiling. The [`projects/`](pr
 Live positions and programs that put the roadmap's skills to work: jobs, internships, hackathons, scholarships, research programs, fellowships, and open source programs tagged with the areas this repo teaches. Open the Apply link to apply on the organization's own page.
 
 <!-- BEGIN_OPPORTUNITIES -->
-#### 💼 Jobs (69)
+#### 💼 Jobs (68)
 
 | Role | Organization | Location | Areas | Apply |
 |---|---|---|---|---|
@@ -254,7 +254,6 @@ Live positions and programs that put the roadmap's skills to work: jobs, interns
 | Senior Program Manager | Lumilens | Bengaluru, India | Semiconductor, Hardware | [Apply](https://jobs.ashbyhq.com/lumilens/b8d9ad06-67cb-4bb0-a8d4-cbe5838964fa) |
 | Senior Signal Integrity Engineer | Lumilens | Bengaluru, India | ASIC, Semiconductor, Electronics | [Apply](https://jobs.ashbyhq.com/lumilens/e9285a8f-df83-4680-96be-9aa566d18f94) |
 | Sr. Manager/Director FP&A | Lumilens | Bengaluru, India | Semiconductor, Hardware, EDA | [Apply](https://jobs.ashbyhq.com/lumilens/c9be49be-29d7-4227-916b-9f52ba761577) |
-| Verification Lead (Lead DV) | Lumilens | Bengaluru, India | Embedded, FPGA, RTL | [Apply](https://jobs.ashbyhq.com/lumilens/b6a08465-22c2-4df7-833f-db4d751568c0) |
 | Salesforce Developer | SPAN | Bengaluru | Computer Architecture, Automotive | [Apply](https://jobs.ashbyhq.com/span/345a4fb1-58a4-4d3a-abc8-9cdedf45de54) |
 | Principal Engineer - SONiC Manageabilit… | Upscale AI | India - Bangalore | Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/749a5df9-9f1c-4590-b162-7531b5b8ed10) |
 | Principal Engineer – Design Verification | Upscale AI | India - Ahmedabad | RTL, ASIC, Semiconductor | [Apply](https://jobs.lever.co/upscale-ai/92bd3153-a8c3-4310-a026-bf178d8290a9) |
